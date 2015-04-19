@@ -565,4 +565,4 @@ You may want to try the following URL:
 
 http://localhost:3000/smile/%3Cscript%3Ealert(%22baka%22)%3C%2Fscript%3E
 
-Thank you.
+That is all for today. Thank you.
